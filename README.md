@@ -1,10 +1,10 @@
-# 💰 Conversor de Moedas
+#  Conversor de Moedas
 
 Conversor de moedas via console em Java, com cotações em tempo real usando a **ExchangeRate API** e desserialização JSON com **GSON**.
 
 ---
 
-## 📋 Funcionalidades
+##  Funcionalidades
 
 - 8 opções de conversão entre moedas:
   - USD → BRL (Dólar → Real)
@@ -21,7 +21,7 @@ Conversor de moedas via console em Java, com cotações em tempo real usando a *
 
 ---
 
-## 🛠️ Pré-requisitos
+##  Pré-requisitos
 
 - **Java 17+** instalado
 - **Maven 3.8+** instalado
@@ -29,7 +29,7 @@ Conversor de moedas via console em Java, com cotações em tempo real usando a *
 
 ---
 
-## 🚀 Como Executar
+##  Como Executar
 
 ### 1. Clone o projeto
 
@@ -52,12 +52,12 @@ java -jar target/conversor-moedas-1.0.0-jar-with-dependencies.jar
 
 ---
 
-## 🖥️ Exemplo de Uso no Console
+##  Exemplo de Uso no Console
 
 ```
 ╔════════════════════════════════════════╗
-║      💰 CONVERSOR DE MOEDAS 💰         ║
-║     Cotações em Tempo Real              ║
+║       CONVERSOR DE MOEDAS              ║
+║     Cotações em Tempo Real             ║
 ╚════════════════════════════════════════╝
 
 ┌────────────────────────────────────────┐
