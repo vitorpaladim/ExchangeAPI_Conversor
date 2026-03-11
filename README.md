@@ -34,7 +34,7 @@ Conversor de moedas via console em Java, com cotações em tempo real usando a *
 ### 1. Clone o projeto
 
 ```bash
-git clone https://github.com/seu-usuario/conversor-moedas.git
+git clone https://github.com/vitorpaladim/ExchangeAPI_Conversor.git
 cd conversor-moedas
 ```
 
